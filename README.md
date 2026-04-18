@@ -18,7 +18,7 @@ metadata:
   name: Vlad
   handle: R00t4X
 spec:
-  role: Learning DevOps & SRE
+  role: Learning DevSecOps
   focus:
     - Infrastructure as Code
     - Container Orchestration

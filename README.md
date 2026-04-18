@@ -6,7 +6,6 @@
 
 [![Telegram](https://img.shields.io/badge/Telegram-@isguys-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/isguys)
 [![Website](https://img.shields.io/badge/r00t4x.dev-CBA6F7?style=for-the-badge&logo=firefox&logoColor=white)](https://r00t4x.dev)
-[![Wiki](https://img.shields.io/badge/DevOps_Wiki-A6E3A1?style=for-the-badge&logo=gitbook&logoColor=black)](https://wiki.r00t4x.dev)
 
 </div>
 

@@ -24,7 +24,7 @@ spec:
     - Container Orchestration
     - CI/CD Pipelines
     - Observability & Monitoring
-  status: DevOps in progress 🚀
+  stаtus: DevOps in progress 🚀
 ```
 
 ---
